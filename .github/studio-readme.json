@@ -1,0 +1,18 @@
+{
+  "title": "phenix3443.github.io",
+  "description": "Hugo site built from the HB Framework starter theme template.",
+  "navigation": {
+    "Overview": "#overview",
+    "Documentation": "#documentation",
+    "License": "#license",
+    "Support": "#support",
+    "Issues": "https://github.com/phenix3443/phenix3443.github.io/issues"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "https://github.com/phenix3443/phenix3443.github.io/blob/main/LICENSE",
+      "image": "https://img.shields.io/badge/license-MIT-blue"
+    }
+  ]
+}
